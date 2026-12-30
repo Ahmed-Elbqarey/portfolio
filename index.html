@@ -76,6 +76,10 @@
       .flipXYX video::-webkit-media-text-track-display {
         transform: matrix(1, 0, 0, -1, 0, 0) !important;
       }
+      /* keep project screenshots from stretching inside the carousel */
+      #projects .slider img {
+        object-fit: cover;
+      }
       /* skill tags: names only, no percentages */
       .skill-tags {
         display: flex;
