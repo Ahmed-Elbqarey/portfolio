@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="hello , my name is ahmed elbqrey iam frontend developoer with high exprince in build web applications and i will happy to work with you" />
+    <meta name="description" content="Ahmed Elbqarey - React front-end developer and web development instructor. I build responsive web applications with React, JavaScript, HTML and CSS." />
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
     <meta name="language" content="English" />
     <meta http-equiv="content-language" content="en" />
@@ -29,7 +29,7 @@
     <meta name="google-site-verification" content="tKJHhZMPiTSGB-6-s-N3vzAhMzZ20sklgIC15TxcUiA" />
     <meta name="revisit-after" content="1 days" />
     <meta property="og:title" content="Ahmed Elbqarey - Personal Portfolio" />
-    <meta property="og:description" content="Ahmed Elbqarey a Front-End web developer" />
+    <meta property="og:description" content="Ahmed Elbqarey - React Front-End Developer and Web Development Instructor" />
     <meta property="og:url" content="https://ahmed-elbqarey.vercel.app" />
     <meta property="og:site_name" content="Ahmed Elbqarey" />
     <meta property="og:type" content="website" />
@@ -37,7 +37,7 @@
     <meta property="og:image" content="https://ahmed-elbqarey.vercel.app/images/screenshot.png" />
     <meta property="twitter:card" content="summary_large_image" />
     <meta property="twitter:title" content="Ahmed Elbqarey - Personal Portfolio" />
-    <meta property="twitter:description" content="Ahmed Elbqarey a Front-End web developer" />
+    <meta property="twitter:description" content="Ahmed Elbqarey - React Front-End Developer and Web Development Instructor" />
     <meta property="twitter:url" content="https://ahmed-elbqarey.vercel.app" />
     <meta property="twitter:site_name" content="Ahmed Elbqarey" />
     <meta property="twitter:type" content="website" />
@@ -75,6 +75,44 @@
 
       .flipXYX video::-webkit-media-text-track-display {
         transform: matrix(1, 0, 0, -1, 0, 0) !important;
+      }
+      /* skill tags: names only, no percentages */
+      .skill-tags {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 0;
+        margin: 0 auto;
+      }
+      .skill-tags li {
+        padding: 9px 18px;
+        border: 1px solid #ffc779;
+        border-radius: 30px;
+        background: rgba(255, 199, 121, 0.08);
+        color: #fff;
+        font-family: "Poppins", sans-serif;
+        font-size: 15px;
+        font-weight: 500;
+        transition: 0.3s;
+      }
+      .skill-tags li:hover {
+        background: #ffc779;
+        color: #111;
+      }
+      .skill-tags--soft li {
+        border-color: rgba(255, 255, 255, 0.45);
+        background: rgba(255, 255, 255, 0.05);
+      }
+      .skill-tags--soft li:hover {
+        background: #fff;
+        color: #111;
+      }
+      @media (max-width: 800px) {
+        .skill-tags li {
+          font-size: 14px;
+          padding: 8px 15px;
+        }
       }
     </style>
   </head>
@@ -128,7 +166,7 @@
         <div class="text">
           <h2>Hello, I'm Ahmed</h2>
 
-          <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=FFC779&random=false&width=435&lines=FrontEnd+Developer;Ahmed+Elbqarey" alt="Typing SVG" />
+          <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=FFC779&random=false&width=520&lines=React+Front-End+Developer;Front-End+Instructor;Ahmed+Elbqarey" alt="Typing SVG" />
 
           <a aria-label="Contact Me" class="contact" href="#contact"
             >contact me
@@ -149,116 +187,33 @@
             <div class="mh-professional-skill">
               <h3>Technical Skills</h3>
 
-              <div class="each-skills">
-                <div class="candidatos">
-                  <div class="parcial">
-                    <div class="info">
-                      <div class="nome">HTML</div>
-
-                      <div class="percentage-num">98%</div>
-                    </div>
-
-                    <div class="progressBar">
-                      <div class="percentagem" style="width: 98%"></div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="candidatos">
-                  <div class="parcial">
-                    <div class="info">
-                      <div class="nome">CSS</div>
-
-                      <div class="percentage-num">96%</div>
-                    </div>
-
-                    <div class="progressBar">
-                      <div class="percentagem" style="width: 96%"></div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="candidatos">
-                  <div class="parcial">
-                    <div class="info">
-                      <div class="nome">BOOTSTRAP</div>
-
-                      <div class="percentage-num">96%</div>
-                    </div>
-
-                    <div class="progressBar">
-                      <div class="percentagem" style="width: 96%"></div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="candidatos">
-                  <div class="parcial">
-                    <div class="info">
-                      <div class="nome">JAVASCRIPT</div>
-
-                      <div class="percentage-num">92%</div>
-                    </div>
-
-                    <div class="progressBar">
-                      <div class="percentagem" style="width: 92%"></div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="candidatos">
-                  <div class="parcial">
-                    <div class="info">
-                      <div class="nome">React.js</div>
-
-                      <div class="percentage-num">60%</div>
-                    </div>
-
-                    <div class="progressBar">
-                      <div class="percentagem" style="width: 60%"></div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="candidatos">
-                  <div class="parcial">
-                    <div class="info">
-                      <div class="nome">Vue.js</div>
-
-                      <div class="percentage-num">35%</div>
-                    </div>
-
-                    <div class="progressBar">
-                      <div class="percentagem" style="width: 35%"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <ul class="skill-tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript (ES6+)</li>
+                <li>React.js</li>
+                <li>Bootstrap</li>
+                <li>Tailwind CSS</li>
+                <li>Responsive Design</li>
+                <li>REST APIs</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
+                <li>Git &amp; GitHub</li>
+              </ul>
             </div>
           </div>
 
           <div class="professional-skills">
             <div class="mh-professional-skills">
               <h3>Professional Skills</h3>
-              <ul class="mh-professional-progress">
-                <li>
-                  <div class="mh-progress mh-progress-circle" data-progress="88"></div>
-                  <div class="pr-skill-name">Communications</div>
-                </li>
-
-                <li>
-                  <div class="mh-progress mh-progress-circle" data-progress="93"></div>
-                  <div class="pr-skill-name">Team Work</div>
-                </li>
-
-                <li>
-                  <div class="mh-progress mh-progress-circle" data-progress="90"></div>
-                  <div class="pr-skill-name">Project Management</div>
-                </li>
-                <li>
-                  <div class="mh-progress mh-progress-circle" data-progress="95"></div>
-                  <div class="pr-skill-name">Creativity</div>
-                </li>
+              <ul class="skill-tags skill-tags--soft">
+                <li>Communication</li>
+                <li>Team Work</li>
+                <li>Project Management</li>
+                <li>Creativity</li>
+                <li>Teaching &amp; Mentoring</li>
+                <li>Problem Solving</li>
               </ul>
             </div>
           </div>
@@ -274,43 +229,13 @@
           <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
             <div class="carousel-inner">
               <div class="carousel-item active">
-                <img loading="lazy" src="images/projects/quran.webp" style="aspect-ratio: 2.09 / 1" class="d-block w-100" alt="Holy Quran" />
+                <img loading="lazy" src="images/projects/e-commers.webp" class="d-block w-100" alt="E-Commerce store" />
                 <div class="carousel-caption">
-                  <a aria-label="live demo" href="https://ahmed-elbqarey.github.io/quran" target="_blank"
+                  <a aria-label="live demo" href="https://e-commers-opal.vercel.app" target="_blank"
                     >Live Demo
                     <i class="fa-solid fa-angles-right"></i>
                   </a>
-                  <h3>Holy Quran</h3>
-                </div>
-              </div>
-              <div class="carousel-item">
-                <img loading="lazy" src="images/projects/adidas.webp" class="d-block w-100" alt="adidas" />
-                <div class="carousel-caption">
-                  <a aria-label="live demo" href="https://ahmed-elbqarey.github.io/adidas" target="_blank"
-                    >Live Demo
-                    <i class="fa-solid fa-angles-right"></i>
-                  </a>
-                  <h3>adidas home page</h3>
-                </div>
-              </div>
-              <div class="carousel-item">
-                <img loading="lazy" src="images/projects/bayt.webp" class="d-block w-100" alt="bayet" />
-                <div class="carousel-caption">
-                  <a aria-label="live demo" href="https://ahmed-elbqarey.github.io/bayt-clone/" target="_blank"
-                    >Live Demo
-                    <i class="fa-solid fa-angles-right"></i>
-                  </a>
-                  <h3>bayet clone</h3>
-                </div>
-              </div>
-              <div class="carousel-item">
-                <img loading="lazy" src="images/projects/Jumia.webp" class="d-block w-100" alt="jumia" />
-                <div class="carousel-caption">
-                  <a aria-label="live demo" href="https://ahmed-elbqarey.github.io/jumia-clone" target="_blank"
-                    >Live Demo
-                    <i class="fa-solid fa-angles-right"></i>
-                  </a>
-                  <h3>jumia clone</h3>
+                  <h3>E-Commerce store</h3>
                 </div>
               </div>
 
@@ -321,9 +246,10 @@
                     >Live Demo
                     <i class="fa-solid fa-angles-right"></i>
                   </a>
-                  <h3>fake store</h3>
+                  <h3>fake store app</h3>
                 </div>
               </div>
+
               <div class="carousel-item">
                 <img loading="lazy" src="images/projects/1-weather-app.png" class="d-block w-100" alt="weather app" />
                 <div class="carousel-caption">
@@ -332,6 +258,17 @@
                     <i class="fa-solid fa-angles-right"></i>
                   </a>
                   <h3>weather app</h3>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <img loading="lazy" src="images/projects/bayt.webp" class="d-block w-100" alt="bayt clone" />
+                <div class="carousel-caption">
+                  <a aria-label="live demo" href="https://ahmed-elbqarey.github.io/bayt-clone/" target="_blank"
+                    >Live Demo
+                    <i class="fa-solid fa-angles-right"></i>
+                  </a>
+                  <h3>bayt clone</h3>
                 </div>
               </div>
             </div>
@@ -354,8 +291,8 @@
 
         <div class="card">
           <div class="heading">
-            Frontend Developer
-            <span>(HTML, CSS &amp; JS)</span>
+            Front-End Developer
+            <span>(React.js, JavaScript, HTML, CSS)</span>
           </div>
           <div class="code">
             <svg xml:space="preserve" viewBox="0 0 472.615 472.615" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" id="Layer_1" version="1.1" fill="#000000">
